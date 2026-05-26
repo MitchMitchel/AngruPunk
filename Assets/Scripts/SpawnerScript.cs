@@ -7,7 +7,7 @@ public class SpawnerScript : MonoBehaviour
     [SerializeField] float spawnDeelay = 3f;
     
 
-    
+
     void Start()
     {
         InvokeRepeating("SpawnerFood", 0, spawnDeelay); 

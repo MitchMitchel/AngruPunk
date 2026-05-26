@@ -4,6 +4,7 @@ public class FoodScript : MonoBehaviour
 {
     private GameObject playerPunk;
     private Animator animPunk;
+    UIScripts ui;
    
 
     public enum Food { Banana, Apple, Stub, JunkFood, Song }
@@ -12,10 +13,11 @@ public class FoodScript : MonoBehaviour
     private void Start()
     {
         playerPunk = GameObject.FindWithTag("Player");
-
+        
         if (playerPunk != null)
         {
             animPunk = playerPunk.GetComponent<Animator>();
+            
             
         }
     }
@@ -31,6 +33,7 @@ public class FoodScript : MonoBehaviour
                 case Food.Apple:
                     animPunk.SetTrigger("EatFood");
                     punk.HealthPlayer(5f);
+                    UIScripts.instance.UpdateScore(20f);
                     punk.audio.PlayOneShot(punk.eatAudio);
                     Destroy(gameObject);
                     break;
@@ -39,7 +42,7 @@ public class FoodScript : MonoBehaviour
                 case Food.JunkFood:
                     animPunk.SetTrigger("Intoxication");
                     punk.DamageEat(-30f);
-                    punk.GetComponent<AudioSource>().Play();
+                    punk.audio.PlayOneShot(punk.vomitAudio,5);
                     Destroy(gameObject);
                     break;    
             }

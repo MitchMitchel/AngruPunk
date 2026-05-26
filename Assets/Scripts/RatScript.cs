@@ -113,7 +113,7 @@ public class RatScript : MonoBehaviour
             isUsed = true;
             HealthRat(ref currentHealth,100f,- 30f);
             ui.UpdateScore(10);
-            audio.PlayOneShot(hitClip);
+            audio.PlayOneShot(hitClip,5);
             ratAnim.SetTrigger("HitRat");
             
             if (punchEffect != null) punchEffect.Play();

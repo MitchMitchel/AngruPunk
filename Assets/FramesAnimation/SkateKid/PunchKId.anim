@@ -31,7 +31,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 0.92
+        time: 0.46
         value: 1
         inSlope: Infinity
         outSlope: Infinity
@@ -40,7 +40,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 1.4
+        time: 0.7
         value: 0
         inSlope: Infinity
         outSlope: Infinity
@@ -61,20 +61,20 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 8444522234868690770, guid: 3b3694f54db513c43b6f8de706da9a01, type: 3}
-    - time: 0.48
+    - time: 0.24
       value: {fileID: -7375674879298578729, guid: 3b3694f54db513c43b6f8de706da9a01, type: 3}
-    - time: 0.92
+    - time: 0.46
       value: {fileID: 618118355001800655, guid: 8b8cedb03a3c038438d84a2654e46ed4, type: 3}
-    - time: 1.4
+    - time: 0.7
       value: {fileID: 7977062078938085817, guid: 3b3694f54db513c43b6f8de706da9a01, type: 3}
-    - time: 1.76
+    - time: 0.88
       value: {fileID: 5509904999529325210, guid: 7f6ac30e93e7ae24d90b808642db27f6, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
     script: {fileID: 0}
     flags: 2
-  m_SampleRate: 25
+  m_SampleRate: 50
   m_WrapMode: 0
   m_Bounds:
     m_Center: {x: 0, y: 0, z: 0}
@@ -110,7 +110,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 1.8
+    m_StopTime: 0.9
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -140,7 +140,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 0.92
+        time: 0.46
         value: 1
         inSlope: Infinity
         outSlope: Infinity
@@ -149,7 +149,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 1.4
+        time: 0.7
         value: 0
         inSlope: Infinity
         outSlope: Infinity

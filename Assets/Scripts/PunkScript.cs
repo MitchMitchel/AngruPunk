@@ -11,6 +11,10 @@ public class PunkScript : MonoBehaviour
     Collider2D hitCollider;
     public AudioSource audio;
     public AudioClip eatAudio;
+    public AudioClip vomitAudio;
+    public AudioClip damageFightAudio;
+    public AudioClip deadSound;
+
     float maxHealth = 100f;
     float currentHealth;
     public UIScripts ui;
@@ -37,7 +41,7 @@ public class PunkScript : MonoBehaviour
         
     }
 
-    // Update is called once per frame
+    
     void Update()
     {
         if (!IsPoisoned && !IsEat)
@@ -92,6 +96,7 @@ public class PunkScript : MonoBehaviour
         if (currentHealth <= 0)
         {
             animPunk.SetBool("IsDeath", true);
+            
             Rigidbody2D rb = GetComponent<Rigidbody2D>();
             if (rb != null)
             {
@@ -113,10 +118,13 @@ public class PunkScript : MonoBehaviour
         currentHealth -= 10f;
         currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
         ui.DamageHealth(currentHealth, maxHealth);
+        audio.PlayOneShot(damageFightAudio,5f);
         if (currentHealth <= 0f)
         {
             isDead = true;
+
             animPunk.SetBool("IsDead",true);
+            audio.PlayOneShot(deadSound, 5f);
             Rigidbody2D rb = GetComponent<Rigidbody2D>();
             if (rb != null)
             {
@@ -130,7 +138,7 @@ public class PunkScript : MonoBehaviour
     }
     void Punch()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             animPunk.SetTrigger("Punch");
             
